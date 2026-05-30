@@ -1,0 +1,44 @@
+{
+  "image_path": "D:/YOLOv11-Face-Recognition/face/test/n000149/0101_01.jpg",
+  "image_size": [
+    131,
+    140
+  ],
+  "yolo_faces_detected": 1,
+  "yolo_time_ms": 1456.9,
+  "selected_bbox": [
+    36,
+    26,
+    58,
+    77
+  ],
+  "iou_score": 0.9453999996185303,
+  "iou_success": true,
+  "scrfd_time_ms": 5574.2,
+  "landmarks": [
+    [
+      48.8677864074707,
+      58.61029052734375
+    ],
+    [
+      75.31538391113281,
+      58.44654083251953
+    ],
+    [
+      59.12588882446289,
+      71.82530975341797
+    ],
+    [
+      50.562904357910156,
+      83.66908264160156
+    ],
+    [
+      73.93086242675781,
+      83.7934799194336
+    ]
+  ],
+  "embedding_dim": 512,
+  "embedding_norm": 1.0,
+  "arcface_time_ms": 17.0,
+  "total_time_ms": 7048.1
+}

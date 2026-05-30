@@ -1,0 +1,50 @@
+{
+  "A": {
+    "method": "YOLO+SCRFD+ArcFace",
+    "best_threshold_far01": 0.22392379123298567,
+    "tpr": 0.9365391185514178,
+    "far": 0.0009812943398689782,
+    "frr": 0.06346088144858217,
+    "eer": 0.0414273721442376,
+    "auc": 0.9851316736790583,
+    "dprime": 10.597155332743903,
+    "tpr@auto_attendance": 0.7827126750939528,
+    "far@auto_attendance": 0.0,
+    "tpr@semi_auto": 0.9010078578749573,
+    "far@semi_auto": 0.0,
+    "tpr@manual_review": 0.9250939528527502,
+    "far@manual_review": 3.1586727678186e-05
+  },
+  "B": {
+    "method": "YOLO+bbox+ArcFace",
+    "best_threshold_far01": 0.2430259461047216,
+    "tpr": 0.8833276392210454,
+    "far": 0.0009939290309402527,
+    "frr": 0.11667236077895456,
+    "eer": 0.04943605430149069,
+    "auc": 0.9825924748791502,
+    "dprime": 8.3626311734151,
+    "tpr@auto_attendance": 0.4970960027331739,
+    "far@auto_attendance": 0.0,
+    "tpr@semi_auto": 0.7458148274683977,
+    "far@semi_auto": 4.2115636904247996e-06,
+    "tpr@manual_review": 0.8418175606422958,
+    "far@manual_review": 0.00018741458422390358
+  },
+  "C": {
+    "method": "InsightFace+ArcFace",
+    "best_threshold_far01": 0.22262658036116534,
+    "tpr": 0.9332827260458839,
+    "far": 0.0009986193723853715,
+    "frr": 0.06671727395411606,
+    "eer": 0.043946551679647325,
+    "auc": 0.9835867502896675,
+    "dprime": 10.567818056706535,
+    "tpr@auto_attendance": 0.7817982456140351,
+    "far@auto_attendance": 0.0,
+    "tpr@semi_auto": 0.9002192982456141,
+    "far@semi_auto": 0.0,
+    "tpr@manual_review": 0.9231612685560054,
+    "far@manual_review": 3.529423977245596e-05
+  }
+}
